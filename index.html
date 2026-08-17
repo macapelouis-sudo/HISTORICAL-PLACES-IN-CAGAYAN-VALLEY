@@ -1,0 +1,4140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+content="Cagayan Heritage - Discover historical, cultural, archaeological and natural places in Cagayan, Philippines.">
+
+<title>Cagayan Heritage | Historical Places</title>
+
+<style>
+
+/* =====================================================
+   ROOT COLORS
+===================================================== */
+
+:root {
+    --forest-green: #123d2a;
+    --deep-green: #071f14;
+    --green-light: #285b3f;
+
+    --dark-brown: #3a2416;
+    --brown-light: #765333;
+
+    --ivory: #fffaf0;
+    --ivory-dark: #eee2c7;
+
+    --antique-gold: #c9a34e;
+    --gold-light: #f0d78a;
+    --gold-dark: #96752f;
+
+    --text-dark: #251b13;
+    --text-light: #f8f1df;
+
+    --white: #ffffff;
+
+    --shadow:
+        0 12px 35px rgba(25, 17, 8, 0.18);
+
+    --shadow-heavy:
+        0 20px 50px rgba(0, 0, 0, 0.28);
+
+    --transition:
+        all .3s ease;
+}
+
+/* =====================================================
+   DARK MODE
+===================================================== */
+
+body.dark-mode {
+    --ivory: #111a15;
+    --ivory-dark: #19251e;
+    --white: #223027;
+    --text-dark: #f5edda;
+    --text-light: #f8f1df;
+
+    --brown-light: #e0bd70;
+}
+
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family:
+        "Segoe UI",
+        Tahoma,
+        Geneva,
+        Verdana,
+        sans-serif;
+
+    background: var(--ivory);
+    color: var(--text-dark);
+    line-height: 1.7;
+
+    transition: var(--transition);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(18,61,42,.98),
+            rgba(7,31,20,.98)
+        );
+
+    border-bottom:
+        3px solid var(--antique-gold);
+
+    box-shadow:
+        0 5px 25px rgba(0,0,0,.25);
+}
+
+.navbar {
+    max-width: 1300px;
+    margin: auto;
+
+    min-height: 78px;
+
+    padding:
+        12px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--ivory);
+    text-decoration: none;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+
+    border:
+        2px solid var(--antique-gold);
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--gold-light);
+
+    font-size: 23px;
+
+    background:
+        rgba(201,163,78,.08);
+}
+
+.logo-text h1 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    line-height: 1.1;
+}
+
+.logo-text span {
+    color: var(--gold-light);
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+nav a {
+    color: var(--ivory);
+
+    text-decoration: none;
+
+    padding:
+        9px 14px;
+
+    border-radius: 5px;
+
+    font-weight: 600;
+
+    transition: var(--transition);
+}
+
+nav a:hover,
+nav a.active {
+    background: var(--antique-gold);
+    color: var(--dark-brown);
+}
+
+.theme-btn {
+    border:
+        1px solid var(--antique-gold);
+
+    background:
+        rgba(255,255,255,.04);
+
+    color: var(--ivory);
+
+    padding:
+        8px 12px;
+
+    border-radius: 5px;
+
+    font-size: 17px;
+
+    transition: var(--transition);
+}
+
+.theme-btn:hover {
+    background: var(--antique-gold);
+    color: var(--dark-brown);
+}
+
+.menu-btn {
+    display: none;
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--ivory);
+
+    font-size: 30px;
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero {
+    min-height: 92vh;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+
+    background:
+        linear-gradient(
+            rgba(7,31,20,.78),
+            rgba(58,36,22,.72)
+        ),
+        url("https://commons.wikimedia.org/wiki/Special:Redirect/file/CallaoCave.jpg")
+        center/cover no-repeat;
+}
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7,31,20,.45),
+            transparent,
+            rgba(58,36,22,.25)
+        );
+
+    pointer-events: none;
+}
+
+.hero-content {
+    max-width: 1300px;
+    width: 100%;
+
+    margin: auto;
+
+    padding:
+        100px 25px;
+
+    color: var(--ivory);
+
+    position: relative;
+    z-index: 2;
+}
+
+.hero-badge {
+    display: inline-block;
+
+    border:
+        1px solid var(--antique-gold);
+
+    color: var(--gold-light);
+
+    padding:
+        8px 17px;
+
+    border-radius: 30px;
+
+    margin-bottom: 20px;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    background:
+        rgba(0,0,0,.18);
+}
+
+.hero h2 {
+    max-width: 900px;
+
+    font-family: Georgia, serif;
+
+    font-size:
+        clamp(45px, 7vw, 85px);
+
+    line-height: 1.02;
+
+    margin-bottom: 25px;
+}
+
+.hero h2 span {
+    color: var(--gold-light);
+}
+
+.hero p {
+    max-width: 730px;
+
+    color: #f8efd9;
+
+    font-size: 18px;
+
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+
+    padding:
+        13px 24px;
+
+    border-radius: 5px;
+
+    border:
+        2px solid var(--antique-gold);
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: var(--transition);
+}
+
+.btn-primary {
+    background: var(--antique-gold);
+    color: var(--dark-brown);
+}
+
+.btn-primary:hover {
+    background: var(--gold-light);
+
+    transform:
+        translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--ivory);
+}
+
+.btn-outline:hover {
+    background: var(--ivory);
+    color: var(--forest-green);
+}
+
+/* =====================================================
+   GENERAL SECTIONS
+===================================================== */
+
+section {
+    padding:
+        90px 20px;
+}
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+
+    margin-bottom: 50px;
+}
+
+.section-heading small {
+    color: var(--gold-dark);
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+}
+
+body.dark-mode .section-heading small {
+    color: var(--gold-light);
+}
+
+.section-heading h2 {
+    color: var(--forest-green);
+
+    font-family: Georgia, serif;
+
+    font-size:
+        clamp(32px, 5vw, 50px);
+
+    margin:
+        10px 0;
+}
+
+body.dark-mode .section-heading h2 {
+    color: var(--gold-light);
+}
+
+.section-heading p {
+    max-width: 780px;
+
+    margin: auto;
+}
+
+/* =====================================================
+   ABOUT
+===================================================== */
+
+#about {
+    background: var(--ivory-dark);
+}
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 50px;
+
+    align-items: center;
+}
+
+.about-image {
+    min-height: 460px;
+
+    border-radius: 14px;
+
+    border:
+        5px solid var(--antique-gold);
+
+    box-shadow: var(--shadow);
+
+    background:
+        linear-gradient(
+            rgba(18,61,42,.12),
+            rgba(58,36,22,.25)
+        ),
+        url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Iguig_Church,_Cagayan.jpg")
+        center/cover no-repeat;
+}
+
+.about-content h3 {
+    color: var(--forest-green);
+
+    font-family: Georgia, serif;
+
+    font-size: 35px;
+
+    margin-bottom: 20px;
+}
+
+body.dark-mode .about-content h3 {
+    color: var(--gold-light);
+}
+
+.about-content p {
+    margin-bottom: 17px;
+}
+
+.heritage-list {
+    list-style: none;
+
+    margin-top: 25px;
+}
+
+.heritage-list li {
+    position: relative;
+
+    padding-left: 30px;
+
+    margin:
+        11px 0;
+}
+
+.heritage-list li::before {
+    content: "◆";
+
+    position: absolute;
+
+    left: 0;
+
+    color: var(--antique-gold);
+}
+
+/* =====================================================
+   STATISTICS
+===================================================== */
+
+.stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+    margin-top: 45px;
+}
+
+.stat {
+    padding: 28px 15px;
+
+    text-align: center;
+
+    background: var(--white);
+
+    border:
+        1px solid rgba(201,163,78,.45);
+
+    border-radius: 10px;
+
+    box-shadow: var(--shadow);
+}
+
+.stat strong {
+    display: block;
+
+    color: var(--antique-gold);
+
+    font-family: Georgia, serif;
+
+    font-size: 34px;
+}
+
+.stat span {
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+/* =====================================================
+   SEARCH
+===================================================== */
+
+.search-area {
+    margin-bottom: 45px;
+}
+
+.search-box {
+    max-width: 850px;
+
+    margin: auto;
+
+    display: flex;
+
+    overflow: hidden;
+
+    background: var(--white);
+
+    border:
+        2px solid var(--antique-gold);
+
+    border-radius: 8px;
+
+    box-shadow: var(--shadow);
+}
+
+.search-box input {
+    flex: 1;
+
+    min-width: 0;
+
+    padding:
+        17px;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: var(--text-dark);
+
+    font-size: 16px;
+}
+
+.search-box button {
+    border: none;
+
+    padding:
+        0 25px;
+
+    background: var(--forest-green);
+
+    color: var(--ivory);
+
+    font-weight: bold;
+
+    transition: var(--transition);
+}
+
+.search-box button:hover {
+    background: var(--dark-brown);
+}
+
+.filter-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.filter-btn {
+    border:
+        1px solid var(--antique-gold);
+
+    background: transparent;
+
+    color: var(--forest-green);
+
+    padding:
+        8px 17px;
+
+    border-radius: 20px;
+
+    transition: var(--transition);
+}
+
+body.dark-mode .filter-btn {
+    color: var(--gold-light);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--forest-green);
+
+    color: var(--ivory);
+}
+
+/* =====================================================
+   PLACE GRID
+===================================================== */
+
+.places-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 30px;
+}
+
+.place-card {
+    background: var(--white);
+
+    border-radius: 13px;
+
+    overflow: hidden;
+
+    border:
+        1px solid rgba(201,163,78,.55);
+
+    box-shadow: var(--shadow);
+
+    transition: var(--transition);
+}
+
+.place-card:hover {
+    transform:
+        translateY(-8px);
+
+    box-shadow:
+        var(--shadow-heavy);
+}
+
+.place-card.hidden {
+    display: none;
+}
+
+.place-image {
+    height: 300px;
+
+    position: relative;
+
+    background:
+        var(--forest-green)
+        center/cover
+        no-repeat;
+
+    overflow: hidden;
+}
+
+.place-image::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            transparent 45%,
+            rgba(0,0,0,.5)
+        );
+}
+
+.place-number {
+    position: absolute;
+
+    top: 15px;
+    left: 15px;
+
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: var(--antique-gold);
+
+    color: var(--dark-brown);
+
+    font-weight: bold;
+
+    z-index: 2;
+}
+
+.place-category {
+    position: absolute;
+
+    bottom: 15px;
+    left: 15px;
+
+    background:
+        rgba(58,36,22,.94);
+
+    color: var(--ivory);
+
+    padding:
+        6px 12px;
+
+    border-radius: 4px;
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+    z-index: 2;
+}
+
+.place-content {
+    padding: 26px;
+}
+
+.place-content h3 {
+    color: var(--forest-green);
+
+    font-family: Georgia, serif;
+
+    font-size: 27px;
+
+    margin-bottom: 7px;
+}
+
+body.dark-mode .place-content h3 {
+    color: var(--gold-light);
+}
+
+.location {
+    color: var(--brown-light);
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+body.dark-mode .location {
+    color: var(--gold-light);
+}
+
+.place-content p {
+    margin-bottom: 20px;
+}
+
+.read-btn {
+    border: none;
+
+    background: var(--forest-green);
+
+    color: var(--ivory);
+
+    padding:
+        11px 18px;
+
+    border-radius: 5px;
+
+    font-weight: bold;
+
+    transition: var(--transition);
+}
+
+.read-btn:hover {
+    background: var(--dark-brown);
+
+    transform:
+        translateY(-2px);
+}
+
+/* =====================================================
+   TIMELINE
+===================================================== */
+
+#timeline {
+    background:
+        linear-gradient(
+            135deg,
+            var(--deep-green),
+            var(--forest-green)
+        );
+
+    color: var(--ivory);
+}
+
+#timeline .section-heading h2,
+#timeline .section-heading small {
+    color: var(--gold-light);
+}
+
+.timeline {
+    max-width: 1000px;
+
+    margin: auto;
+
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 0;
+    bottom: 0;
+
+    width: 3px;
+
+    background:
+        var(--antique-gold);
+}
+
+.timeline-item {
+    width: 50%;
+
+    padding:
+        20px 40px;
+
+    position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+    left: 0;
+
+    text-align: right;
+}
+
+.timeline-item:nth-child(even) {
+    left: 50%;
+}
+
+.timeline-dot {
+    position: absolute;
+
+    top: 28px;
+
+    width: 18px;
+    height: 18px;
+
+    background:
+        var(--antique-gold);
+
+    border:
+        4px solid var(--forest-green);
+
+    border-radius: 50%;
+}
+
+.timeline-item:nth-child(odd)
+.timeline-dot {
+    right: -9px;
+}
+
+.timeline-item:nth-child(even)
+.timeline-dot {
+    left: -9px;
+}
+
+.timeline-content {
+    background:
+        rgba(255,250,240,.08);
+
+    padding: 20px;
+
+    border:
+        1px solid rgba(201,163,78,.5);
+
+    border-radius: 8px;
+
+    backdrop-filter: blur(5px);
+}
+
+.timeline-content h3 {
+    color: var(--gold-light);
+
+    font-family: Georgia, serif;
+
+    margin-bottom: 5px;
+}
+
+/* =====================================================
+   MODAL
+===================================================== */
+
+.modal {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 3000;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        rgba(0,0,0,.78);
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    width: 100%;
+
+    max-width: 900px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    position: relative;
+
+    background: var(--ivory);
+
+    color: var(--text-dark);
+
+    border:
+        3px solid var(--antique-gold);
+
+    border-radius: 12px;
+
+    padding: 38px;
+
+    animation:
+        modalOpen .3s ease;
+}
+
+@keyframes modalOpen {
+    from {
+        opacity: 0;
+        transform: scale(.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.close-modal {
+    position: absolute;
+
+    top: 10px;
+    right: 18px;
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--dark-brown);
+
+    font-size: 32px;
+}
+
+body.dark-mode .close-modal {
+    color: var(--gold-light);
+}
+
+.modal-content h2 {
+    color: var(--forest-green);
+
+    font-family: Georgia, serif;
+
+    font-size: 38px;
+
+    margin-bottom: 10px;
+}
+
+body.dark-mode .modal-content h2 {
+    color: var(--gold-light);
+}
+
+.modal-content h3 {
+    color: var(--brown-light);
+
+    margin-top: 25px;
+
+    margin-bottom: 8px;
+
+    font-family: Georgia, serif;
+}
+
+body.dark-mode .modal-content h3 {
+    color: var(--gold-light);
+}
+
+.modal-content p {
+    margin-bottom: 12px;
+}
+
+.modal-image {
+    width: 100%;
+
+    height: 330px;
+
+    object-fit: cover;
+
+    border-radius: 9px;
+
+    border:
+        2px solid var(--antique-gold);
+
+    margin:
+        10px 0 25px;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+    background:
+        linear-gradient(
+            135deg,
+            #2d1b10,
+            #472c1b
+        );
+
+    color: var(--ivory);
+
+    padding:
+        60px 20px 25px;
+}
+
+.footer-grid {
+    max-width: 1300px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        2fr 1fr 1fr;
+
+    gap: 40px;
+}
+
+footer h3 {
+    color: var(--gold-light);
+
+    font-family: Georgia, serif;
+
+    margin-bottom: 15px;
+}
+
+footer a {
+    display: block;
+
+    color: var(--ivory);
+
+    text-decoration: none;
+
+    margin: 7px 0;
+
+    transition: var(--transition);
+}
+
+footer a:hover {
+    color: var(--gold-light);
+
+    padding-left: 5px;
+}
+
+.copyright {
+    max-width: 1300px;
+
+    margin:
+        40px auto 0;
+
+    padding-top: 20px;
+
+    border-top:
+        1px solid rgba(255,255,255,.2);
+
+    text-align: center;
+
+    font-size: 13px;
+}
+
+/* =====================================================
+   BACK TO TOP
+===================================================== */
+
+#topBtn {
+    position: fixed;
+
+    bottom: 25px;
+    right: 25px;
+
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    border:
+        2px solid var(--antique-gold);
+
+    background:
+        var(--forest-green);
+
+    color: var(--ivory);
+
+    display: none;
+
+    z-index: 1500;
+
+    font-size: 18px;
+}
+
+#topBtn.show {
+    display: block;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width: 950px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+
+        position: absolute;
+
+        top: 78px;
+
+        left: 0;
+        right: 0;
+
+        background:
+            var(--forest-green);
+
+        flex-direction: column;
+
+        padding: 15px;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    nav a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .places-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns:
+            1fr 1fr;
+    }
+
+    .timeline::before {
+        left: 20px;
+    }
+
+    .timeline-item,
+    .timeline-item:nth-child(even) {
+        width: 100%;
+
+        left: 0;
+
+        text-align: left;
+
+        padding-left: 55px;
+        padding-right: 10px;
+    }
+
+    .timeline-item:nth-child(odd)
+    .timeline-dot,
+    .timeline-item:nth-child(even)
+    .timeline-dot {
+        left: 11px;
+        right: auto;
+    }
+}
+
+@media(max-width:600px) {
+
+    .navbar {
+        padding:
+            12px 15px;
+    }
+
+    .logo-text h1 {
+        font-size: 17px;
+    }
+
+    .logo-text span {
+        font-size: 7px;
+    }
+
+    .hero {
+        min-height: 85vh;
+    }
+
+    .hero-content {
+        padding:
+            60px 18px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding:
+            60px 15px;
+    }
+
+    .about-image {
+        min-height: 300px;
+    }
+
+    .place-image {
+        height: 230px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box button {
+        padding:
+            0 15px;
+    }
+
+    .modal-content {
+        padding:
+            30px 20px;
+    }
+
+    .modal-content h2 {
+        font-size: 29px;
+    }
+
+    .modal-image {
+        height: 220px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header>
+
+<div class="navbar">
+
+<a href="#home" class="logo">
+
+<div class="logo-icon">
+✦
+</div>
+
+<div class="logo-text">
+
+<h1>Cagayan Heritage</h1>
+
+<span>
+HISTORY • CULTURE • NATURE
+</span>
+
+</div>
+
+</a>
+
+<button
+class="menu-btn"
+id="menuBtn"
+aria-label="Open navigation">
+
+☰
+
+</button>
+
+<nav id="nav">
+
+<a href="#home" class="active">
+Home
+</a>
+
+<a href="#about">
+About
+</a>
+
+<a href="#places">
+Places
+</a>
+
+<a href="#timeline">
+Timeline
+</a>
+
+<button
+class="theme-btn"
+id="themeBtn"
+aria-label="Toggle dark mode">
+
+☾
+
+</button>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section
+class="hero"
+id="home">
+
+<div class="hero-content">
+
+<span class="hero-badge">
+EXPLORE CAGAYAN
+</span>
+
+<h2>
+Where
+<span>History</span>
+Meets Nature
+</h2>
+
+<p>
+Discover the historical churches, archaeological
+treasures, pilgrimage destinations, Spanish-era
+landmarks, caves, lighthouses, and cultural
+heritage sites that tell the story of Cagayan.
+</p>
+
+<div class="hero-buttons">
+
+<a
+href="#places"
+class="btn btn-primary">
+
+Explore Places
+
+</a>
+
+<a
+href="#about"
+class="btn btn-outline">
+
+Learn More
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     ABOUT
+===================================================== -->
+
+<section id="about">
+
+<div class="container">
+
+<div class="section-heading">
+
+<small>
+OUR HERITAGE
+</small>
+
+<h2>
+Discover Cagayan
+</h2>
+
+<p>
+A province where ancient history, faith,
+archaeology, architecture, nature,
+and local traditions meet.
+</p>
+
+</div>
+
+
+<div class="about-grid">
+
+<div class="about-image"></div>
+
+<div class="about-content">
+
+<h3>
+A Journey Through Time
+</h3>
+
+<p>
+Cagayan has a rich heritage shaped by
+indigenous communities, Spanish colonial
+history, Catholic missions, archaeology,
+trade, agriculture, and its relationship
+with the Cagayan River and surrounding
+landscapes.
+</p>
+
+<p>
+The National Historical Commission of the
+Philippines maintains historical records for
+numerous Cagayan sites, including churches,
+lighthouses, historical settlements, and
+other heritage structures.
+</p>
+
+<ul class="heritage-list">
+
+<li>
+Ancient archaeological discoveries
+</li>
+
+<li>
+Spanish-era churches and architecture
+</li>
+
+<li>
+Religious pilgrimage destinations
+</li>
+
+<li>
+Historic settlements and former colonial centers
+</li>
+
+<li>
+Historic lighthouses and coastal heritage
+</li>
+
+<li>
+Caves and geological landscapes
+</li>
+
+<li>
+Cagayan River cultural heritage
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+
+<div class="stats">
+
+<div class="stat">
+<strong>10+</strong>
+<span>Featured Heritage Sites</span>
+</div>
+
+<div class="stat">
+<strong>400+</strong>
+<span>Years of Recorded History</span>
+</div>
+
+<div class="stat">
+<strong>2</strong>
+<span>Major Heritage Themes</span>
+</div>
+
+<div class="stat">
+<strong>1</strong>
+<span>Rich Cagayan Heritage</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     PLACES
+===================================================== -->
+
+<section id="places">
+
+<div class="container">
+
+<div class="section-heading">
+
+<small>
+DESTINATIONS
+</small>
+
+<h2>
+Historical & Natural Places
+</h2>
+
+<p>
+Search and explore selected historical,
+religious, archaeological, architectural,
+and natural destinations in Cagayan.
+</p>
+
+</div>
+
+
+<!-- SEARCH -->
+
+<div class="search-area">
+
+<div class="search-box">
+
+<input
+type="search"
+id="searchInput"
+placeholder="Search places, towns, history..."
+aria-label="Search places">
+
+<button id="searchBtn">
+🔎 Search
+</button>
+
+</div>
+
+
+<div class="filter-buttons">
+
+<button
+class="filter-btn active"
+data-filter="all">
+All
+</button>
+
+<button
+class="filter-btn"
+data-filter="cave">
+Caves
+</button>
+
+<button
+class="filter-btn"
+data-filter="church">
+Churches
+</button>
+
+<button
+class="filter-btn"
+data-filter="pilgrimage">
+Pilgrimage
+</button>
+
+<button
+class="filter-btn"
+data-filter="archaeology">
+Archaeology
+</button>
+
+<button
+class="filter-btn"
+data-filter="lighthouse">
+Lighthouses
+</button>
+
+<button
+class="filter-btn"
+data-filter="heritage">
+Heritage
+</button>
+
+</div>
+
+</div>
+
+
+<div class="places-grid">
+
+
+<!-- =====================================================
+     01 CALLAO CAVE
+===================================================== -->
+
+<article
+class="place-card"
+data-category="cave archaeology heritage"
+data-search="callao cave penablanca cagayan homo luzonensis archaeology national park limestone">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/CallaoCave.jpg');
+">
+
+<div class="place-number">
+01
+</div>
+
+<div class="place-category">
+CAVE • ARCHAEOLOGY
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Callao Cave
+</h3>
+
+<div class="location">
+📍 Peñablanca, Cagayan
+</div>
+
+<p>
+A major limestone cave and archaeological
+site associated with important discoveries
+of ancient human remains, including
+Homo luzonensis.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('callao')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     02 DUBA CAVE
+===================================================== -->
+
+<article
+class="place-card"
+data-category="cave heritage"
+data-search="duba cave san miguel baggao cagayan skylight falls underground river">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/Callao_Cave.jpg');
+">
+
+<div class="place-number">
+02
+</div>
+
+<div class="place-category">
+CAVE • ECOTOURISM
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Duba Cave
+</h3>
+
+<div class="location">
+📍 San Miguel, Baggao, Cagayan
+</div>
+
+<p>
+A wet cave known for underground water
+passages, limestone formations, biodiversity,
+and Skylight Falls.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('duba')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     03 IGUIG CALVARY HILLS
+===================================================== -->
+
+<article
+class="place-card"
+data-category="pilgrimage heritage church"
+data-search="iguig calvary hills iguig church stations cross cagayan river">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/Iguig_Church,_Cagayan.jpg');
+">
+
+<div class="place-number">
+03
+</div>
+
+<div class="place-category">
+PILGRIMAGE • HERITAGE
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Iguig Calvary Hills
+</h3>
+
+<div class="location">
+📍 Iguig, Cagayan
+</div>
+
+<p>
+An approximately 11-hectare pilgrimage
+destination featuring life-size representations
+of the 14 Stations of the Cross.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('iguig')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     04 SAINT PHILOMENE
+===================================================== -->
+
+<article
+class="place-card"
+data-category="church heritage"
+data-search="saint philomene church alcala cagayan red brick 1845 1881 revolution">
+
+<div
+class="place-image"
+style="
+background-image:
+linear-gradient(
+rgba(20,40,25,.2),
+rgba(50,25,15,.3)
+),
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/IGUIG_Church.jpg');
+">
+
+<div class="place-number">
+04
+</div>
+
+<div class="place-category">
+CHURCH • HERITAGE
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Saint Philomene Parish Church
+</h3>
+
+<div class="location">
+📍 Alcala, Cagayan
+</div>
+
+<p>
+A historic red-brick church connected with
+the early development of Alcala and the
+history of the Philippine Revolution.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('philomene')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     05 BASILICA PIAT
+===================================================== -->
+
+<article
+class="place-card"
+data-category="church pilgrimage heritage"
+data-search="basilica piat our lady piat apo baket cagayan 1604 1622 1954 1997">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/Basilica_of_Piat.jpg');
+">
+
+<div class="place-number">
+05
+</div>
+
+<div class="place-category">
+BASILICA • PILGRIMAGE
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Basilica Minore of Our Lady of Piat
+</h3>
+
+<div class="location">
+📍 Piat, Cagayan
+</div>
+
+<p>
+A major Marian pilgrimage destination
+housing the historic image popularly
+known as Our Lady of Piat or Apo Baket.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('piat')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     06 CAPE ENGANO
+===================================================== -->
+
+<article
+class="place-card"
+data-category="lighthouse heritage"
+data-search="cape engano lighthouse palaui island santa ana cagayan spanish 1892">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/Cape_Enga%C3%B1o_Lighthouse.jpg');
+">
+
+<div class="place-number">
+06
+</div>
+
+<div class="place-category">
+LIGHTHOUSE • HERITAGE
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Cape Engaño Lighthouse
+</h3>
+
+<div class="location">
+📍 Palaui Island, Santa Ana
+</div>
+
+<p>
+A Spanish colonial-era lighthouse on
+Palaui Island that was completed in
+1892 and served maritime navigation.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('cape')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     07 TUGUEGARAO CATHEDRAL
+===================================================== -->
+
+<article
+class="place-card"
+data-category="church heritage"
+data-search="tuguegarao cathedral saint peter metropolitan cathedral cagayan church">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/IGUIG_Church.jpg');
+">
+
+<div class="place-number">
+07
+</div>
+
+<div class="place-category">
+CATHEDRAL • HERITAGE
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Saint Peter and Paul Cathedral
+</h3>
+
+<div class="location">
+📍 Tuguegarao City, Cagayan
+</div>
+
+<p>
+One of the major religious and architectural
+landmarks of Tuguegarao and an important
+center of Catholic heritage in Cagayan.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('cathedral')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     08 CAMALANIUGAN CHURCH
+===================================================== -->
+
+<article
+class="place-card"
+data-category="church heritage"
+data-search="camalaniugan church cagayan dominican 1596 1719 1845 silk weaving">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/IGUIG_Church.jpg');
+">
+
+<div class="place-number">
+08
+</div>
+
+<div class="place-category">
+CHURCH • HERITAGE
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Church of Camalaniugan
+</h3>
+
+<div class="location">
+📍 Camalaniugan, Cagayan
+</div>
+
+<p>
+A historically significant church community
+whose ecclesiastical administration was
+accepted by the Dominicans in 1596.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('camalaniugan')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     09 PAMPLONA CHURCH
+===================================================== -->
+
+<article
+class="place-card"
+data-category="church heritage"
+data-search="pamplona church cagayan massi 1614 earthquake 1721 1901">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/IGUIG_Church.jpg');
+">
+
+<div class="place-number">
+09
+</div>
+
+<div class="place-category">
+CHURCH • HERITAGE
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Church of Pamplona
+</h3>
+
+<div class="location">
+📍 Pamplona, Cagayan
+</div>
+
+<p>
+A historic church whose origins are traced
+to the early Spanish colonial period and
+the former settlement of Massi.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('pamplona')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     10 LAL-LO NUEVA SEGOVIA
+===================================================== -->
+
+<article
+class="place-card"
+data-category="heritage archaeology"
+data-search="lal-lo lallo nueva segovia cagayan historic settlement cathedral dominican">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/IGUIG_Church.jpg');
+">
+
+<div class="place-number">
+10
+</div>
+
+<div class="place-category">
+HISTORIC SITE
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Lal-lo / Nueva Segovia
+</h3>
+
+<div class="location">
+📍 Lal-lo, Cagayan
+</div>
+
+<p>
+A historic Cagayan settlement associated
+with the colonial-era development of
+Nueva Segovia and several early parishes.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('lallo')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     11 CHURCH OF MAL AUEG
+===================================================== -->
+
+<article
+class="place-card"
+data-category="church heritage"
+data-search="malaueg church rizal cagayan red brick colonial">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/IGUIG_Church.jpg');
+">
+
+<div class="place-number">
+11
+</div>
+
+<div class="place-category">
+CHURCH • HERITAGE
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Church of Malaueg
+</h3>
+
+<div class="location">
+📍 Rizal, Cagayan
+</div>
+
+<p>
+A historic religious structure listed by
+the National Historical Commission of the
+Philippines among Cagayan's marked heritage
+sites.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('malaueg')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     12 PATA CHURCH
+===================================================== -->
+
+<article
+class="place-card"
+data-category="church heritage"
+data-search="pata church sanchez mira cagayan historical church">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/IGUIG_Church.jpg');
+">
+
+<div class="place-number">
+12
+</div>
+
+<div class="place-category">
+CHURCH • HERITAGE
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+Church of Pata
+</h3>
+
+<div class="location">
+📍 Sanchez-Mira, Cagayan
+</div>
+
+<p>
+A historical church site in northern Cagayan
+listed in the National Registry of Historic
+Sites and Structures.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('pata')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+
+<!-- =====================================================
+     13 SAN JACINTO CHAPEL
+===================================================== -->
+
+<article
+class="place-card"
+data-category="church heritage pilgrimage"
+data-search="san jacinto chapel cagayan historical chapel">
+
+<div
+class="place-image"
+style="
+background-image:
+url('https://commons.wikimedia.org/wiki/Special:Redirect/file/IGUIG_Church.jpg');
+">
+
+<div class="place-number">
+13
+</div>
+
+<div class="place-category">
+CHAPEL • HERITAGE
+</div>
+
+</div>
+
+<div class="place-content">
+
+<h3>
+San Jacinto Chapel
+</h3>
+
+<div class="location">
+📍 San Jacinto, Cagayan
+</div>
+
+<p>
+A historic religious site included in the
+National Historical Commission of the
+Philippines registry for Cagayan.
+</p>
+
+<button
+class="read-btn"
+onclick="openModal('sanjacinto')">
+
+Read Full History
+
+</button>
+
+</div>
+
+</article>
+
+</div>
+
+
+<p
+id="noResults"
+style="
+display:none;
+text-align:center;
+margin-top:40px;
+font-weight:bold;
+">
+
+No places found.
+Try another search or category.
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     TIMELINE
+===================================================== -->
+
+<section id="timeline">
+
+<div class="container">
+
+<div class="section-heading">
+
+<small>
+HERITAGE TIMELINE
+</small>
+
+<h2>
+A Journey Through Cagayan's Past
+</h2>
+
+</div>
+
+
+<div class="timeline">
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1596
+</h3>
+
+<p>
+The ecclesiastical administration of
+Camalaniugan was accepted by the
+Dominicans.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1614
+</h3>
+
+<p>
+The historic church community of
+Pamplona was established as the
+Church of Massi.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1604
+</h3>
+
+<p>
+Historical accounts traditionally associate
+this period with the arrival of the image
+later venerated as Our Lady of Piat.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1622
+</h3>
+
+<p>
+The image associated with Our Lady of
+Piat was transferred from Lal-lo to Piat.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1721
+</h3>
+
+<p>
+The historic Pamplona church was partly
+destroyed by an earthquake and later
+repaired.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1765–1787
+</h3>
+
+<p>
+The historic St. James the Apostle Church
+in Iguig was constructed during the
+Spanish colonial period.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1845
+</h3>
+
+<p>
+The parish and town of Alcala were
+established on January 25.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1881
+</h3>
+
+<p>
+Major construction of the red-brick
+Saint Philomene Church began.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1892
+</h3>
+
+<p>
+Cape Engaño Lighthouse on Palaui Island
+was completed and entered service during
+the Spanish colonial period.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1898
+</h3>
+
+<p>
+The Philippine Revolution affected several
+Spanish colonial institutions and communities
+throughout Cagayan.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1935
+</h3>
+
+<p>
+Callao Cave was established as a national
+park through Proclamation No. 827.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1954
+</h3>
+
+<p>
+The image of Our Lady of Piat was
+canonically crowned.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1982
+</h3>
+
+<p>
+Iguig Calvary Hills was conceived under
+the leadership of parish priest
+Fr. Rogelio Cortez.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+1997
+</h3>
+
+<p>
+The Shrine of Our Lady of Piat was
+elevated to the rank of minor basilica.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+2007
+</h3>
+
+<p>
+Important archaeological research at
+Callao Cave contributed to the study
+that eventually recognized Homo luzonensis.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<h3>
+2009
+</h3>
+
+<p>
+Duba Cave was explored and surveyed
+during Baggao Cave Guide Training.
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+
+<h3>
+Cagayan Heritage
+</h3>
+
+<p>
+A digital educational heritage project
+showcasing selected historical, cultural,
+religious, archaeological, architectural,
+and natural treasures of Cagayan.
+</p>
+
+</div>
+
+
+<div>
+
+<h3>
+Explore
+</h3>
+
+<a href="#home">
+Home
+</a>
+
+<a href="#about">
+About
+</a>
+
+<a href="#places">
+Places
+</a>
+
+<a href="#timeline">
+Timeline
+</a>
+
+</div>
+
+
+<div>
+
+<h3>
+Featured Places
+</h3>
+
+<a href="#places">
+Callao Cave
+</a>
+
+<a href="#places">
+Iguig Calvary Hills
+</a>
+
+<a href="#places">
+Basilica of Piat
+</a>
+
+<a href="#places">
+Cape Engaño Lighthouse
+</a>
+
+<a href="#places">
+Camalaniugan Church
+</a>
+
+<a href="#places">
+Pamplona Church
+</a>
+
+</div>
+
+</div>
+
+
+<div class="copyright">
+
+© 2026 Cagayan Heritage.
+Educational website project.
+
+</div>
+
+</footer>
+
+
+<!-- =====================================================
+     HISTORY MODAL
+===================================================== -->
+
+<div
+class="modal"
+id="historyModal">
+
+<div class="modal-content">
+
+<button
+class="close-modal"
+id="closeModal">
+
+×
+
+</button>
+
+<div id="modalBody"></div>
+
+</div>
+
+</div>
+
+
+<!-- =====================================================
+     BACK TO TOP
+===================================================== -->
+
+<button id="topBtn">
+↑
+</button>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+/* =====================================================
+   MOBILE MENU
+===================================================== */
+
+const menuBtn =
+    document.getElementById("menuBtn");
+
+const nav =
+    document.getElementById("nav");
+
+menuBtn.addEventListener(
+    "click",
+    () => {
+
+        nav.classList.toggle("open");
+
+    }
+);
+
+document
+.querySelectorAll("nav a")
+.forEach(link => {
+
+    link.addEventListener(
+        "click",
+        () => {
+
+            nav.classList.remove("open");
+
+        }
+    );
+
+});
+
+
+/* =====================================================
+   DARK MODE
+===================================================== */
+
+const themeBtn =
+    document.getElementById("themeBtn");
+
+themeBtn.addEventListener(
+    "click",
+    () => {
+
+        document.body
+        .classList
+        .toggle("dark-mode");
+
+        if (
+            document.body
+            .classList
+            .contains("dark-mode")
+        ) {
+
+            themeBtn.textContent = "☀";
+
+            localStorage.setItem(
+                "cagayanTheme",
+                "dark"
+            );
+
+        } else {
+
+            themeBtn.textContent = "☾";
+
+            localStorage.setItem(
+                "cagayanTheme",
+                "light"
+            );
+
+        }
+
+    }
+);
+
+if (
+    localStorage.getItem("cagayanTheme")
+    === "dark"
+) {
+
+    document.body
+    .classList
+    .add("dark-mode");
+
+    themeBtn.textContent = "☀";
+
+}
+
+
+/* =====================================================
+   SEARCH
+===================================================== */
+
+const searchInput =
+    document.getElementById(
+        "searchInput"
+    );
+
+const searchBtn =
+    document.getElementById(
+        "searchBtn"
+    );
+
+const cards =
+    document.querySelectorAll(
+        ".place-card"
+    );
+
+const noResults =
+    document.getElementById(
+        "noResults"
+    );
+
+
+function performSearch() {
+
+    const query =
+        searchInput.value
+        .toLowerCase()
+        .trim();
+
+    let found = 0;
+
+    cards.forEach(card => {
+
+        const searchableText =
+            (
+                card.innerText +
+                " " +
+                card.dataset.search
+            )
+            .toLowerCase();
+
+        if (
+            query === "" ||
+            searchableText.includes(query)
+        ) {
+
+            card.classList.remove(
+                "hidden"
+            );
+
+            found++;
+
+        } else {
+
+            card.classList.add(
+                "hidden"
+            );
+
+        }
+
+    });
+
+    noResults.style.display =
+        found === 0
+        ? "block"
+        : "none";
+
+}
+
+
+searchBtn.addEventListener(
+    "click",
+    performSearch
+);
+
+searchInput.addEventListener(
+    "input",
+    performSearch
+);
+
+searchInput.addEventListener(
+    "keydown",
+    event => {
+
+        if (
+            event.key === "Enter"
+        ) {
+
+            performSearch();
+
+        }
+
+    }
+);
+
+
+/* =====================================================
+   FILTERS
+===================================================== */
+
+const filterButtons =
+    document.querySelectorAll(
+        ".filter-btn"
+    );
+
+filterButtons.forEach(button => {
+
+    button.addEventListener(
+        "click",
+        () => {
+
+            filterButtons.forEach(
+                btn => {
+
+                    btn.classList.remove(
+                        "active"
+                    );
+
+                }
+            );
+
+            button.classList.add(
+                "active"
+            );
+
+            const filter =
+                button.dataset.filter;
+
+            let found = 0;
+
+            cards.forEach(card => {
+
+                if (
+                    filter === "all" ||
+                    card.dataset.category
+                    .includes(filter)
+                ) {
+
+                    card.classList.remove(
+                        "hidden"
+                    );
+
+                    found++;
+
+                } else {
+
+                    card.classList.add(
+                        "hidden"
+                    );
+
+                }
+
+            });
+
+            noResults.style.display =
+                found === 0
+                ? "block"
+                : "none";
+
+            searchInput.value = "";
+
+        }
+    );
+
+});
+
+
+/* =====================================================
+   HISTORY DATA
+===================================================== */
+
+const historyData = {
+
+
+callao: {
+
+content: `
+
+<img
+class="modal-image"
+src="https://commons.wikimedia.org/wiki/Special:Redirect/file/CallaoCave.jpg"
+alt="Callao Cave">
+
+<h2>
+Callao Cave
+</h2>
+
+<p>
+<strong>📍 Peñablanca, Cagayan</strong>
+</p>
+
+<p>
+Callao Cave is one of the best-known
+archaeological and natural heritage sites
+in Cagayan. It is part of a limestone
+cave system in Peñablanca.
+</p>
+
+<h3>
+Archaeological Importance
+</h3>
+
+<p>
+Archaeological investigations in the
+Callao Cave system produced evidence
+of ancient human activity and remains
+associated with Homo luzonensis.
+</p>
+
+<h3>
+Geological Heritage
+</h3>
+
+<p>
+The cave developed through geological
+processes involving limestone and water,
+creating chambers, passages, formations,
+and natural openings.
+</p>
+
+<h3>
+National Park
+</h3>
+
+<p>
+Callao Cave was established as a national
+park in 1935 through Proclamation No. 827.
+</p>
+
+<h3>
+Cultural Significance
+</h3>
+
+<p>
+The cave is important not only to archaeology
+but also to tourism, education, geology,
+and local heritage.
+</p>
+
+`
+
+},
+
+
+duba: {
+
+content: `
+
+<h2>
+Duba Cave
+</h2>
+
+<p>
+<strong>
+📍 San Miguel, Baggao, Cagayan
+</strong>
+</p>
+
+<p>
+Duba Cave is a wet cave environment
+associated with Baggao's extensive
+limestone landscape.
+</p>
+
+<h3>
+Cave Exploration
+</h3>
+
+<p>
+The cave became more formally explored
+during cave guide training activities in
+Baggao.
+</p>
+
+<h3>
+Natural Features
+</h3>
+
+<p>
+The cave contains underground water
+passages, limestone formations, and
+waterfalls including the feature known
+as Skylight Falls.
+</p>
+
+<h3>
+Conservation
+</h3>
+
+<p>
+Cave ecosystems are sensitive environments
+and require responsible tourism and
+conservation.
+</p>
+
+`
+
+},
+
+
+iguig: {
+
+content: `
+
+<img
+class="modal-image"
+src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Iguig_Church,_Cagayan.jpg"
+alt="Iguig Church">
+
+<h2>
+Iguig Calvary Hills
+</h2>
+
+<p>
+<strong>
+📍 Iguig, Cagayan
+</strong>
+</p>
+
+<p>
+Iguig Calvary Hills is an approximately
+11-hectare pilgrimage destination beside
+the historic St. James the Apostle Parish
+Church.
+</p>
+
+<h3>
+Calvary Hills
+</h3>
+
+<p>
+The site features life-size concrete
+representations of the traditional
+14 Stations of the Cross.
+</p>
+
+<h3>
+Historic Church
+</h3>
+
+<p>
+The nearby St. James the Apostle Church
+is a historic brick church associated
+with the Spanish colonial period.
+</p>
+
+<h3>
+Cagayan River
+</h3>
+
+<p>
+The elevated area provides views of the
+Cagayan River and surrounding countryside.
+</p>
+
+`
+
+},
+
+
+philomene: {
+
+content: `
+
+<h2>
+Saint Philomene Parish Church
+</h2>
+
+<p>
+<strong>
+📍 Alcala, Cagayan
+</strong>
+</p>
+
+<p>
+Saint Philomene Parish Church is a
+historic red-brick church associated
+with the development of Alcala.
+</p>
+
+<h3>
+1845
+</h3>
+
+<p>
+The parish and town of Alcala were
+established on January 25, 1845.
+</p>
+
+<h3>
+1881
+</h3>
+
+<p>
+Major construction of the present
+red-brick church began in 1881 under
+Fr. Casimiro Gonzalez, OP.
+</p>
+
+<h3>
+Philippine Revolution
+</h3>
+
+<p>
+The church complex became connected
+with events during the revolutionary
+period of the late nineteenth century.
+</p>
+
+<h3>
+Architectural Heritage
+</h3>
+
+<p>
+The large-scale use of red brick makes
+the church an important example of
+Cagayan's colonial-era architecture.
+</p>
+
+`
+
+},
+
+
+piat: {
+
+content: `
+
+<img
+class="modal-image"
+src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Basilica_of_Piat.jpg"
+alt="Basilica of Our Lady of Piat">
+
+<h2>
+Basilica Minore of Our Lady of Piat
+</h2>
+
+<p>
+<strong>
+📍 Piat, Cagayan
+</strong>
+</p>
+
+<p>
+The Basilica Minore of Our Lady of Piat
+is one of the most important Marian
+pilgrimage destinations in Cagayan.
+</p>
+
+<h3>
+Arrival of the Image
+</h3>
+
+<p>
+Historical tradition associates the image
+with its arrival in the Philippines from
+Macau in 1604.
+</p>
+
+<h3>
+Transfer to Piat
+</h3>
+
+<p>
+The image was later transferred from
+Lal-lo to Piat in 1622.
+</p>
+
+<h3>
+Apo Baket
+</h3>
+
+<p>
+Devotees commonly call the image
+Apo Baket and associate it with
+the title Mother of Cagayan.
+</p>
+
+<h3>
+Canonical Coronation
+</h3>
+
+<p>
+The image was canonically crowned in
+1954.
+</p>
+
+<h3>
+Minor Basilica
+</h3>
+
+<p>
+The shrine was elevated to the rank
+of minor basilica in 1997.
+</p>
+
+`
+
+},
+
+
+cape: {
+
+content: `
+
+<img
+class="modal-image"
+src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Cape_Enga%C3%B1o_Lighthouse.jpg"
+alt="Cape Engaño Lighthouse">
+
+<h2>
+Cape Engaño Lighthouse
+</h2>
+
+<p>
+<strong>
+📍 Palaui Island, Santa Ana, Cagayan
+</strong>
+</p>
+
+<p>
+Cape Engaño Lighthouse is a historic
+lighthouse on Palaui Island and one of
+Cagayan's most recognizable Spanish-era
+coastal landmarks.
+</p>
+
+<h3>
+Spanish Colonial Era
+</h3>
+
+<p>
+Construction began in 1888 and the
+lighthouse was completed in 1892.
+</p>
+
+<h3>
+Maritime Navigation
+</h3>
+
+<p>
+Its position overlooking the Philippine
+Sea and Babuyan Channel made it important
+to maritime navigation.
+</p>
+
+<h3>
+Heritage Importance
+</h3>
+
+<p>
+The lighthouse is recognized in the
+National Registry of Historic Sites
+and Structures.
+</p>
+
+`
+
+},
+
+
+cathedral: {
+
+content: `
+
+<h2>
+Saint Peter and Paul Cathedral
+</h2>
+
+<p>
+<strong>
+📍 Tuguegarao City, Cagayan
+</strong>
+</p>
+
+<p>
+The cathedral is one of Tuguegarao's
+major religious and architectural
+landmarks.
+</p>
+
+<h3>
+Religious Heritage
+</h3>
+
+<p>
+It has served as an important center
+of Catholic life in the provincial
+capital and the surrounding region.
+</p>
+
+<h3>
+Architectural Heritage
+</h3>
+
+<p>
+Its large historic church complex
+contributes to the architectural
+identity of central Tuguegarao.
+</p>
+
+`
+
+},
+
+
+camalaniugan: {
+
+content: `
+
+<h2>
+Church of Camalaniugan
+</h2>
+
+<p>
+<strong>
+📍 Camalaniugan, Cagayan
+</strong>
+</p>
+
+<p>
+The National Historical Commission of
+the Philippines records the ecclesiastical
+administration of Camalaniugan as having
+been accepted by the Dominicans on
+June 15, 1596.
+</p>
+
+<h3>
+Fire and Reconstruction
+</h3>
+
+<p>
+The church and convent were destroyed
+by fire in 1719. They were rebuilt and
+later destroyed again by a typhoon in
+1845.
+</p>
+
+<h3>
+Silk Weaving
+</h3>
+
+<p>
+Historical records also connect the
+parish with the development of silk
+weaving. Rev. Francisco Rojano, O.P.
+introduced European looms in 1737.
+</p>
+
+`
+
+},
+
+
+pamplona: {
+
+content: `
+
+<h2>
+Church of Pamplona
+</h2>
+
+<p>
+<strong>
+📍 Pamplona, Cagayan
+</strong>
+</p>
+
+<p>
+The National Historical Commission of
+the Philippines records the church as
+having been constructed in 1614 as
+the Church of Massi.
+</p>
+
+<h3>
+Earthquake
+</h3>
+
+<p>
+The church was partly destroyed by
+an earthquake in 1721 and was later
+repaired.
+</p>
+
+<h3>
+Local Government History
+</h3>
+
+<p>
+Historical records also associate the
+church premises with the first election
+of town officials in 1901.
+</p>
+
+`
+
+},
+
+
+lallo: {
+
+content: `
+
+<h2>
+Lal-lo / Nueva Segovia
+</h2>
+
+<p>
+<strong>
+📍 Lal-lo, Cagayan
+</strong>
+</p>
+
+<p>
+Lal-lo is one of the important historic
+settlements of Cagayan and is associated
+with the colonial-era development of
+Nueva Segovia.
+</p>
+
+<h3>
+Colonial Religious Administration
+</h3>
+
+<p>
+Historical records describe multiple
+parishes in the former Lal-lo area,
+including parishes administered by
+Dominican missionaries.
+</p>
+
+<h3>
+Historic Significance
+</h3>
+
+<p>
+The town's history reflects the early
+development of colonial administration,
+Christian missions, river-based communities,
+and trade in Cagayan.
+</p>
+
+`
+
+},
+
+
+malaueg: {
+
+content: `
+
+<h2>
+Church of Malaueg
+</h2>
+
+<p>
+<strong>
+📍 Rizal, Cagayan
+</strong>
+</p>
+
+<p>
+The Church of Malaueg is listed by the
+National Historical Commission of the
+Philippines among Cagayan's historical
+church structures.
+</p>
+
+<h3>
+Architectural Heritage
+</h3>
+
+<p>
+The church represents the historical
+religious architecture associated with
+the Spanish colonial period in Cagayan.
+</p>
+
+<h3>
+Community Heritage
+</h3>
+
+<p>
+Its significance is connected not only
+to architecture but also to the history
+of the local community.
+</p>
+
+`
+
+},
+
+
+pata: {
+
+content: `
+
+<h2>
+Church of Pata
+</h2>
+
+<p>
+<strong>
+📍 Sanchez-Mira, Cagayan
+</strong>
+</p>
+
+<p>
+The Church of Pata is a historical
+religious structure listed in the
+National Historical Commission of the
+Philippines registry.
+</p>
+
+<h3>
+Heritage Significance
+</h3>
+
+<p>
+The church contributes to the historic
+religious landscape of northern Cagayan
+and reflects the province's long tradition
+of Catholic heritage.
+</p>
+
+`
+
+},
+
+
+sanjacinto: {
+
+content: `
+
+<h2>
+San Jacinto Chapel
+</h2>
+
+<p>
+<strong>
+📍 San Jacinto, Cagayan
+</strong>
+</p>
+
+<p>
+San Jacinto Chapel is included among
+the historical religious structures
+recorded by the National Historical
+Commission of the Philippines.
+</p>
+
+<h3>
+Local Heritage
+</h3>
+
+<p>
+The chapel represents the religious
+history of the local community and
+forms part of Cagayan's broader
+heritage landscape.
+</p>
+
+`
+
+}
+
+};
+
+
+/* =====================================================
+   MODAL FUNCTIONS
+===================================================== */
+
+const modal =
+    document.getElementById(
+        "historyModal"
+    );
+
+const modalBody =
+    document.getElementById(
+        "modalBody"
+    );
+
+const closeModal =
+    document.getElementById(
+        "closeModal"
+    );
+
+
+function openModal(place) {
+
+    const data =
+        historyData[place];
+
+    if (!data) return;
+
+    modalBody.innerHTML =
+        data.content;
+
+    modal.classList.add("show");
+
+    document.body.style.overflow =
+        "hidden";
+
+}
+
+
+function closeHistoryModal() {
+
+    modal.classList.remove(
+        "show"
+    );
+
+    document.body.style.overflow =
+        "";
+
+}
+
+
+closeModal.addEventListener(
+    "click",
+    closeHistoryModal
+);
+
+
+modal.addEventListener(
+    "click",
+    event => {
+
+        if (
+            event.target === modal
+        ) {
+
+            closeHistoryModal();
+
+        }
+
+    }
+);
+
+
+document.addEventListener(
+    "keydown",
+    event => {
+
+        if (
+            event.key === "Escape"
+        ) {
+
+            closeHistoryModal();
+
+        }
+
+    }
+);
+
+
+/* =====================================================
+   BACK TO TOP
+===================================================== */
+
+const topBtn =
+    document.getElementById(
+        "topBtn"
+    );
+
+window.addEventListener(
+    "scroll",
+    () => {
+
+        if (
+            window.scrollY > 500
+        ) {
+
+            topBtn.classList.add(
+                "show"
+            );
+
+        } else {
+
+            topBtn.classList.remove(
+                "show"
+            );
+
+        }
+
+    }
+);
+
+
+topBtn.addEventListener(
+    "click",
+    () => {
+
+        window.scrollTo({
+
+            top: 0,
+
+            behavior: "smooth"
+
+        });
+
+    }
+);
+
+
+/* =====================================================
+   ACTIVE NAVIGATION
+===================================================== */
+
+const sections =
+    document.querySelectorAll(
+        "section[id]"
+    );
+
+const navLinks =
+    document.querySelectorAll(
+        "nav a"
+    );
+
+
+window.addEventListener(
+    "scroll",
+    () => {
+
+        let current = "";
+
+        sections.forEach(
+            section => {
+
+                const sectionTop =
+                    section.offsetTop - 130;
+
+                if (
+                    window.scrollY >=
+                    sectionTop
+                ) {
+
+                    current =
+                        section.getAttribute(
+                            "id"
+                        );
+
+                }
+
+            }
+        );
+
+        navLinks.forEach(
+            link => {
+
+                link.classList.remove(
+                    "active"
+                );
+
+                if (
+                    link.getAttribute(
+                        "href"
+                    )
+                    === "#" + current
+                ) {
+
+                    link.classList.add(
+                        "active"
+                    );
+
+                }
+
+            }
+        );
+
+    }
+);
+
+
+/* =====================================================
+   CLOSE MOBILE MENU WHEN CLICKING OUTSIDE
+===================================================== */
+
+document.addEventListener(
+    "click",
+    event => {
+
+        if (
+            !nav.contains(event.target) &&
+            !menuBtn.contains(event.target)
+        ) {
+
+            nav.classList.remove(
+                "open"
+            );
+
+        }
+
+    }
+);
+
+</script>
+
+</body>
+</html>
